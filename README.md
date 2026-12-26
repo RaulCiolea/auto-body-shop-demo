@@ -1,55 +1,66 @@
-# Demo de site pentru ateliere de caroserie, vopsitorie și folie&nbsp;PPF
+# Auto body shop website demo
 
-Un site de o pagină, gândit întâi pentru telefon. Clientul vede ce face atelierul și trimite pe WhatsApp două poze cu mașina, iar de acolo se stabilește inspecția.
+A one-page website for shops that do body repair, paint and paint protection film (PPF). It is designed for the phone first: customers see what the shop does, send two photos of the car on WhatsApp, and the shop books the inspection from there.
 
-**[Deschideți pagina demonstrativă](https://raulciolea.github.io/bodywork_ppf_site/)**
+**[Open the live demo](https://raulciolea.github.io/auto-body-shop-demo/)** in Romanian, the main language, or **[in English](https://raulciolea.github.io/auto-body-shop-demo/en/)**.
 
-[![Primul ecran: un coupé negru într-un garaj, sub tuburi aprinse, și titlul „La lumină se vede tot.”](capturi/desktop.jpg)](https://raulciolea.github.io/bodywork_ppf_site/)
+[![The first screen: a black coupe in a garage under lit tubes, with the headline “Light shows everything.”](screenshots/desktop.jpg)](https://raulciolea.github.io/auto-body-shop-demo/en/)
 
-## Ce puteți încerca
+## What you can try
 
-### Aceeași capotă, înainte și după
+### The same hood, before and after
 
-Trageți bara peste capotă, cu degetul, cu mouse-ul sau din săgețile tastaturii. Unde este lovitura, linia de lumină se îndoaie și se rupe. După reparație trece întreagă. Lovitura este simulată pe o fotografie, iar pagina spune acest lucru.
+Drag the bar across the hood with a finger, the mouse or the arrow keys. Hail damage shows up in the reflections: their edges turn wavy. After the repair, the reflections run straight across the whole hood. The dents are simulated on a photograph, and the page says so.
 
-![Aceeași capotă neagră: lovită în stânga barei, reparată în dreapta ei](capturi/inainte-dupa.jpg)
+![The same hood: hail damage to the left of the bar, repaired to the right of it](screenshots/before-after.jpg)
 
-### Zonele acoperite de folie
+### How much the film covers
 
-Alegeți una dintre cele trei variante și vedeți pe mașină ce elemente sunt protejate. Varianta aleasă este trecută automat în mesajul pentru WhatsApp.
+Choose one of the three options and see on the car which panels are protected. The option you choose is added to the WhatsApp message.
 
-![Un coupé gri pe care elementele acoperite de folie sunt colorate în portocaliu, lângă lista lor](capturi/zone-folie.jpg)
+![A gray coupe with the film-covered panels colored orange, next to the list of panels](screenshots/film-coverage.jpg)
 
-### Lumina din garaj
+### The lights in the garage
 
-La deschiderea paginii, tuburile se aprind pe rând, o singură dată. Butonul „Stingeți lumina” le stinge, iar pe mașină rămân aprinse numai stopurile.
+When the page opens, the tubes come on one after another, once. The “Turn the lights off” button switches them off, and only the tail lights stay on.
 
-### Mesajul pentru WhatsApp
+### The WhatsApp message
 
-Clientul primește un text gata scris, în care completează marca, modelul și ce s-a întâmplat. Pagina demonstrativă nu are un număr de telefon, de aceea butonul arată mesajul în loc să deschidă WhatsApp.
+Customers get a message that is already written. They fill in the make, the model and what happened, then attach the photos. The demo has no shop phone number, so the button shows the message instead of opening WhatsApp.
 
-## Pe telefon
+### Romanian and English
+
+The language link in the header opens the same section in the other language. All texts, image descriptions and prepared messages exist in both.
+
+## On the phone
 
 <p>
-<img src="capturi/telefon-primul-ecran.jpg" width="32%" alt="Primul ecran, pe telefon">
-<img src="capturi/telefon-reparam.jpg" width="32%" alt="Secțiunea Reparăm, pe telefon">
-<img src="capturi/telefon-mesaj.jpg" width="32%" alt="Mesajul pregătit pentru WhatsApp, pe telefon">
+<img src="screenshots/phone-romanian.jpg" width="32%" alt="The first screen on a phone, in Romanian">
+<img src="screenshots/phone-english.jpg" width="32%" alt="The first screen on a phone, in English">
+<img src="screenshots/phone-message.jpg" width="32%" alt="The prepared WhatsApp message on a phone">
 </p>
 
-## Cum este făcută pagina
+## How the page is made
 
-- Este un singur fișier HTML, cu fonturile și imaginile în el. Nu cere nimic de la alte servere.
-- Nu folosește cookie-uri, formulare sau instrumente de analiză și publicitate.
-- Se poate parcurge numai din tastatură, iar textul poate fi mărit la 200%.
-- Respectă setarea de mișcare redusă a dispozitivului și se citește și fără JavaScript.
-- Este verificată automat în Chrome, la 13 lățimi între 320 și 1920 px, și separat în WebKit, motorul folosit de Safari.
+- One HTML file for each language, with the style, the script and the fonts inside. The photographs are separate files in several sizes, so each screen loads only the size it needs.
+- No requests to other servers, no cookies, no forms, no analytics or advertising tools.
+- It can be used with the keyboard alone, and the text can be enlarged to 200%.
+- It follows the reduced motion setting of the device and stays readable without JavaScript.
+- It is tested automatically in Chrome at 13 widths from 320 to 1920 px, and separately in WebKit, the engine Safari uses.
 
-## Ce se înlocuiește pentru un atelier
+## What changes for a shop
 
-Pagina nu aparține unei firme. Numele, localitatea, telefonul, adresa, programul și datele juridice sunt între paranteze drepte și se completează cu datele atelierului. Variantele de folie și răspunsurile la întrebări se confirmă cu fiecare client. Nu apar prețuri, recenzii sau statistici, fiindcă acestea pot veni numai de la atelier.
+The page does not belong to a company. The name, city, phone number, address, hours and legal details are in square brackets and are replaced with the shop’s own. The film options and the answers to the common questions are confirmed with each client. There are no prices, reviews or statistics, because those can only come from the shop.
 
-## Drepturi
+## Contact
 
-© 2026 Raul Ciolea. Toate drepturile rezervate. Pagina, textele și codul pot fi văzute, dar nu pot fi copiate sau refolosite fără acord scris. Condițiile sunt în [LICENSE.md](LICENSE.md).
+Made by Raul Ciolea. For a page like this for your shop:
 
-Fotografiile și fonturile aparțin autorilor lor. Lista și licențele sunt în [licente](licente/README.md).
+- WhatsApp: [+40 755 801 102](https://wa.me/40755801102)
+- Email: [raulciolea862@gmail.com](mailto:raulciolea862@gmail.com)
+
+## Rights
+
+© 2026 Raul Ciolea. All rights reserved. The page, its texts and its code can be viewed, but not copied or reused without written permission. The terms are in [LICENSE.md](LICENSE.md).
+
+The photographs and the typefaces belong to their authors. They are listed, with their licenses, in [licenses](licenses/README.md).

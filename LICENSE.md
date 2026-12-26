@@ -1,13 +1,9 @@
-# Drepturi de autor
-
-© 2026 Raul Ciolea. Toate drepturile rezervate.
-
-Pagina, textele, codul și capturile din acest repository pot fi văzute pe GitHub și la adresa https://raulciolea.github.io/bodywork_ppf_site/. Fără acordul scris al autorului, nu pot fi copiate, modificate, publicate în altă parte sau folosite pentru alt site. Fac excepție drepturile pe care Termenii GitHub le dau utilizatorilor pentru repository-urile publice.
-
-Fotografiile, fonturile și pictograma SAL aparțin autorilor lor și rămân sub licențele lor. Sunt enumerate în [licente/README.md](licente/README.md).
-
-## In English
+# Copyright
 
 © 2026 Raul Ciolea. All rights reserved.
 
-This repository is public for viewing only. Without the author's written permission, the page, texts, code and screenshots may not be copied, modified, published elsewhere or used for another website, except as the GitHub Terms of Service allow for public repositories. Third-party photographs, fonts and the ANPC pictogram keep their own licences, listed in [licente/README.md](licente/README.md).
+The page, texts, code and screenshots in this repository can be viewed on GitHub and at https://raulciolea.github.io/auto-body-shop-demo/. Without the author’s written permission, they may not be copied, modified, published elsewhere or used for another website. This does not limit the rights that the GitHub Terms of Service give to users of public repositories.
+
+The photographs, the typefaces and the SAL pictogram belong to their authors and stay under their own licenses. They are listed in [licenses/README.md](licenses/README.md).
+
+To ask for permission, write to [raulciolea862@gmail.com](mailto:raulciolea862@gmail.com).
