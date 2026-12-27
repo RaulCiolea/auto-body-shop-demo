@@ -8,17 +8,17 @@ A one-page website for shops that do body repair, paint and paint protection fil
 
 ## What you can try
 
-### The coats of paint
-
-Scroll to the services: primer, base coat, clear coat and film go on a strip of bodywork, one after the other, once. After that the light follows the scrolling and the mouse. The dull coats blur the tubes on the ceiling, the clear coat and the film reflect them as sharp lines. The page draws the strip itself, and the footer says it is an illustration.
-
-![A strip of bodywork under light tubes, from bare metal to film, with the name of each coat under it](screenshots/coats-of-paint.jpg)
-
 ### The same hood, before and after
 
 Drag the bar across the hood with a finger, the mouse or the arrow keys. Hail damage shows up in the reflections: their edges turn wavy. After the repair, the reflections run straight across the whole hood. The dents are simulated on a photograph, and the page says so.
 
 ![The same hood: hail damage to the left of the bar, repaired to the right of it](screenshots/before-after.jpg)
+
+### The full process
+
+Below the hood, primer, base coat, clear coat and film go on a strip of bodywork, one after the other, once. After that the light follows the scrolling and the mouse. The dull coats blur the tubes on the ceiling, the clear coat and the film reflect them as sharp lines. The page draws the strip itself, and the footer says it is an illustration.
+
+![A strip of bodywork under light tubes, from bare metal to film, with the name of each coat under it](screenshots/coats-of-paint.jpg)
 
 ### How much the film covers
 
