@@ -9,16 +9,15 @@ All of them come from Unsplash under the [Unsplash License](https://unsplash.com
 | Place on the page | Author | Original photograph |
 |---|---|---|
 | First screen | Mate Vanyek | [cUYgAUS0PN4](https://unsplash.com/photos/cUYgAUS0PN4) |
-| Repair, large picture | Zoshua Colah | [CNciVh_m1rU](https://unsplash.com/photos/CNciVh_m1rU) |
-| Repair, small picture | Egor Vikhrev | [cD7nA_pqj6E](https://unsplash.com/photos/cD7nA_pqj6E) |
-| Paint, large picture | Eugenia Pan'kiv | [Xbgu6L9YyAE](https://unsplash.com/photos/Xbgu6L9YyAE) |
-| Paint, small picture | Eugenia Pan'kiv | [Vno9rNyyzxo](https://unsplash.com/photos/Vno9rNyyzxo) |
-| Protect, large picture | Deniz Demirci | [dlJelFmdpOc](https://unsplash.com/photos/dlJelFmdpOc) |
-| Protect, small picture | Neelabh Raj | [cw1914zDHUs](https://unsplash.com/photos/cw1914zDHUs) |
+| Repair | Zoshua Colah | [CNciVh_m1rU](https://unsplash.com/photos/CNciVh_m1rU) |
+| Paint | Eugenia Pan'kiv | [Xbgu6L9YyAE](https://unsplash.com/photos/Xbgu6L9YyAE) |
+| Protect | Deniz Demirci | [dlJelFmdpOc](https://unsplash.com/photos/dlJelFmdpOc) |
 | Before and after | Eyosias G | [MN3_noM5mCo](https://unsplash.com/photos/MN3_noM5mCo), with simulated hail dents |
 | Film coverage | Josh Berquist | [_4sWbzH5fp8](https://unsplash.com/photos/_4sWbzH5fp8) |
 | Estimate | Kenny | [F_EZo6Rr_bE](https://unsplash.com/photos/F_EZo6Rr_bE) |
 | Contact | Mate Vanyek | [prQbkMfnecM](https://unsplash.com/photos/prQbkMfnecM) |
+
+The strip with the coats of paint is not a photograph: the page draws it.
 
 The page is not connected with the makers of the cars in the pictures.
 
