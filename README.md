@@ -22,13 +22,13 @@ Below the hood, primer, base coat, clear coat and film go on a strip of bodywork
 
 ### How much the film covers
 
-Choose one of the three options and see on the car which panels are covered: they are lit, the others stay in shade. The option you choose is added to the WhatsApp message.
+Choose one of the three options and see on the car which panels are covered: they are lit, the others stay in shade. The option you choose goes into the WhatsApp message, and the button under the options shows that message on the page.
 
 ![A gray coupe with the film-covered panels lit and the others in shade, next to the three options](screenshots/film-coverage.jpg)
 
 ### The WhatsApp message
 
-Two questions write the message: how the shop can help, and which car it is. A link under a service answers the first one by itself. The page shows how much of the message is ready, and the photos are attached in WhatsApp. Nothing leaves the page until the customer presses the button. The demo has no shop phone number, so here the button shows the message instead of opening WhatsApp.
+Two questions write the message: how the shop can help, and which car it is. A link under a service answers the first one by itself. “I am not sure” clears the other answers, names them and offers them back with one press. The page shows how much of the message is ready, and the photos are attached in WhatsApp. Nothing leaves the page until the customer presses the button. The demo has no shop phone number, so here the button shows the message instead of opening WhatsApp.
 
 ### Romanian and English
 
@@ -47,7 +47,7 @@ The language link in the header opens the same section in the other language. Al
 - One main button on every screen, always orange. No other text, line or control uses that color.
 - On the phone, the button is large and a bar at the bottom keeps it within reach of the thumb.
 - Small groups: five steps in the process, three film options, five answers to choose from, four steps to the estimate.
-- Every press gets an answer at once, and the progress towards the message is always visible.
+- Every press gets an answer at once, with a finger or a mouse, and the progress towards the message is always visible.
 - The last section says what happens next and that a message commits the customer to nothing.
 
 ## How the page is made
@@ -57,7 +57,7 @@ The language link in the header opens the same section in the other language. Al
 - No requests to other servers, no cookies, no analytics or advertising tools. What the visitor chooses or types stays in the page and leaves it only as the WhatsApp message.
 - It can be used with the keyboard alone, and the text can be enlarged to 200%.
 - It follows the reduced motion setting of the device and stays readable without JavaScript.
-- It is tested automatically in Chrome at 13 widths from 320 to 1920 px, and separately in WebKit, the engine Safari uses.
+- It is tested automatically in Chrome at 13 widths from 320 to 1920 px, and separately in WebKit, the engine Safari uses, also with touch at phone size.
 
 ## What changes for a shop
 
