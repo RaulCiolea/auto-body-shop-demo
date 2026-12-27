@@ -1,0 +1,3 @@
+# Count the compressed style and script in the language statistics.
+*.css linguist-generated=false
+*.js linguist-generated=false

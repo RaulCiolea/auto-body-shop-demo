@@ -42,7 +42,8 @@ The language link in the header opens the same section in the other language. Al
 
 ## How the page is made
 
-- One HTML file for each language, with the style, the script and the fonts inside. The photographs are separate files in several sizes, so each screen loads only the size it needs.
+- Plain HTML, CSS and JavaScript, without a framework. Both languages share the same style, script, fonts and photographs, so changing the language loads only the new text.
+- The photographs come in several sizes, and each screen loads only the size it needs.
 - No requests to other servers, no cookies, no forms, no analytics or advertising tools.
 - It can be used with the keyboard alone, and the text can be enlarged to 200%.
 - It follows the reduced motion setting of the device and stays readable without JavaScript.
